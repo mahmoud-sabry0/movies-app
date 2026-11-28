@@ -1,0 +1,57 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  transition: background-color 0.3s, color 0.3s;
+  background-color: #101010;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Light theme */
+body.light {
+  background-color: #f2f2f2;
+  color: #111;
+}
+body.light .navbar {
+  background-color: #f2f2f2;
+  border-color: #ccc;
+}
+body.light .navbar_links a,
+body.light .navbar_links a.active {
+  color: #111;
+}
+body.light .navbar_logo,
+body.light .movie_list_heading {
+  color: #e0a800;
+}
+body.light .movie_filter_item:hover {
+  background-color: #ddd;
+}
+body.light .movie_filter_item.active {
+  background-color: #111;
+  color: #fff;
+}
+body.light .movie_sorting {
+  background-color: #fff;
+  border: 1px solid #ccc;
+}
