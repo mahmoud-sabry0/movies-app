@@ -1,16 +1,87 @@
-# React + Vite
+# 🎬 MovieManiac
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A fast, modern movie browser built with React and Vite. Explore **Popular**, **Top Rated** and **Upcoming** movies from [TMDB](https://www.themoviedb.org/), filter by rating, sort the results, and switch between dark and light themes.
 
-Currently, two official plugins are available:
+**Live demo:** [mahmoud-sabry0.github.io/movies-app](https://mahmoud-sabry0.github.io/movies-app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+![MovieManiac screenshot](screenshot.png)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔥 Three sections: Popular, Top Rated and Upcoming
+- ⭐ Rating filters: 8+, 7+ and 6+ stars
+- ↕️ Sort by date or rating, ascending or descending
+- 🌗 Dark / light theme toggle
+- 🎞️ Movie cards with poster, title, release date, rating and overview, linking to the TMDB page
+- ⏳ Loading and error states
+- 📱 Responsive grid layout
 
-## Expanding the Oxlint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+| Area    | Tech                                   |
+| ------- | -------------------------------------- |
+| UI      | React, plain CSS                       |
+| Build   | Vite                                   |
+| Linting | Oxlint                                 |
+| Data    | [TMDB API](https://developer.themoviedb.org/) |
+| Hosting | GitHub Pages                           |
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Navbar/      # Logo, theme toggle, section links
+│   ├── MovieList/   # Fetching, filtering and sorting
+│   └── MovieCard/   # Single movie card
+├── App.jsx
+└── main.jsx
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- A TMDB API Read Access Token — get one from your [TMDB account settings](https://www.themoviedb.org/settings/api)
+
+### Run locally
+
+```bash
+git clone https://github.com/mahmoud-sabry0/movies-app.git
+cd movies-app
+npm install
+```
+
+Create a `.env` file in the project root:
+
+```env
+VITE_TMDB_TOKEN=your_tmdb_read_access_token
+```
+
+Then start the dev server:
+
+```bash
+npm run dev
+```
+
+### Scripts
+
+| Command           | Description                    |
+| ----------------- | ------------------------------ |
+| `npm run dev`     | Start the dev server           |
+| `npm run build`   | Production build to `dist/`    |
+| `npm run preview` | Preview the production build   |
+| `npm run lint`    | Lint with Oxlint               |
+
+## Credits
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Author
+
+**Mahmoud Sabry** — [GitHub](https://github.com/mahmoud-sabry0)
